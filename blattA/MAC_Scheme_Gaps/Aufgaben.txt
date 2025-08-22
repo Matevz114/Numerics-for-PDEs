@@ -1,0 +1,13 @@
+Einige Matlab Files in diesem Ordner enthalten Lücken.
+Füllen Sie diese, in der Reihenfolge, wie sie auf dem Aufgabenblatt behandelt werden.
+
+Die folgenden Files enthalten Lücken:
+MAC_Scheme.m
+Generate_Mesh.m
+Create_UxV_Block.m
+Create_UxU_Block.m
+Create_UxP_Block.m
+Apply_BC_Top_U.m
+Apply_BC_Right_U.m
+Apply_BC_Left_U.m
+Apply_BC_Bottom_U.m
